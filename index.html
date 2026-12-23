@@ -4,83 +4,395 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Kırkgöz Yol Yardım | Gaziantep 7/24 Oto Kurtarma</title>
-
-<meta name="description" content="Gaziantep 7/24 yol yardım, oto kurtarma, araç taşıma ve acil çekici hizmeti. Kırkgöz Yol Yardım: 0543 488 46 71. Her zaman yanınızda!">
-
-<meta name="keywords" content="Gaziantep yol yardım, Gaziantep oto kurtarma, Gaziantep çekici, 7/24 yol yardım, araç taşıma">
+<title>Kırkgöz Yol Yardım | Gaziantep 7/24 Çekici ve Oto Kurtarma</title>
+<meta name="description" content="Gaziantep ve çevre illerde 7/24 yol yardım, oto kurtarma ve araç taşıma. Kırkgöz Yol Yardım 0543 488 46 71. Her zaman yanınızda!">
+<meta name="theme-color" content="#101114">
 
 <style>
+:root{
+  --orange:#ff6b19;
+  --orange2:#ff8a36;
+  --black:#101114;
+  --panel:#191b20;
+  --white:#f7f7f7;
+  --muted:#a9abb2;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#101010;color:#fff;line-height:1.6}
-:root{--orange:#ff6b00;--dark:#101010;--card:#1b1b1b}
-a{text-decoration:none;color:inherit}
-header{background:#080808;border-bottom:2px solid var(--orange);position:sticky;top:0;z-index:10}
-.nav{max-width:1150px;margin:auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
-.logo{font-size:23px;font-weight:900;color:white}
-.logo span{color:var(--orange)}
-nav{display:flex;gap:22px;font-size:14px}
-nav a:hover{color:var(--orange)}
-.hero{min-height:590px;display:flex;align-items:center;background:linear-gradient(90deg,#080808 5%,rgba(8,8,8,.88) 45%,rgba(8,8,8,.35)),url('kirkgoz-kurtarici.jpg.jpeg') center/cover no-repeat}
-.hero-content{max-width:1150px;width:100%;margin:auto;padding:65px 20px}
-.tag{display:inline-block;background:var(--orange);padding:7px 14px;border-radius:4px;font-weight:bold;font-size:13px}
-h1{font-size:clamp(38px,6vw,66px);line-height:1.12;margin:22px 0}
-h1 span{color:var(--orange)}
-.hero p{font-size:18px;color:#ddd;max-width:570px}
-.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{padding:14px 22px;border-radius:5px;font-weight:bold;display:inline-block}
-.orange{background:var(--orange);color:white}
-.outline{border:1px solid white;color:white}
-.btn:hover{opacity:.85}
-section{padding:75px 20px}
-.container{max-width:1100px;margin:auto}
-.section-title{text-align:center;font-size:34px;margin-bottom:12px}
-.section-title span{color:var(--orange)}
-.subtitle{text-align:center;color:#aaa;margin-bottom:38px}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.service{background:var(--card);padding:27px 22px;border:1px solid #292929;border-radius:9px;transition:.2s}
-.service:hover{border-color:var(--orange);transform:translateY(-4px)}
-.service .symbol{font-size:35px;margin-bottom:12px}
-.service h3{margin-bottom:9px;color:var(--orange)}
-.service p{color:#bbb;font-size:14px}
-.about{background:#181818}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.about h2{font-size:34px;margin-bottom:18px}
-.about h2 span{color:var(--orange)}
-.about p{color:#ccc;margin-bottom:15px}
-.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
-.feature{background:#242424;padding:13px;border-left:3px solid var(--orange)}
-.callout{background:linear-gradient(110deg,#ff6b00,#c74700);text-align:center}
-.callout h2{font-size:34px;margin-bottom:10px}
-.callout p{margin-bottom:22px}
-.callout .btn{background:#111}
-.reviews{text-align:center}
-.reviews a{color:var(--orange);font-weight:bold;text-decoration:underline}
-.contact{background:#181818}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.contact-card{background:#242424;padding:25px;border-radius:8px}
-.contact-card h3{color:var(--orange);margin-bottom:10px}
-.contact-card p{color:#ddd}
-footer{background:#080808;text-align:center;padding:30px 20px;color:#999;font-size:13px}
-footer strong{color:var(--orange)}
-.mobile-buttons{display:none}
-@media(max-width:750px){
-nav{display:none}
-.hero{min-height:560px;background-position:60% center}
-.hero-content{padding:50px 20px}
-.services{grid-template-columns:1fr 1fr}
-.about-grid,.contact-grid{grid-template-columns:1fr}
-section{padding:55px 18px}
-.mobile-buttons{display:flex;position:fixed;bottom:0;left:0;width:100%;z-index:20}
-.mobile-buttons a{width:50%;text-align:center;padding:15px 5px;font-weight:bold;background:#16a34a}
-.mobile-buttons a:first-child{background:var(--orange)}
-body{padding-bottom:50px}
+body{
+  background:var(--black);
+  color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.6;
 }
-@media(max-width:430px){
-.services{grid-template-columns:1fr}
-.logo{font-size:19px}
-.features{grid-template-columns:1fr}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,92%);margin:auto}
+
+/* ÜST MENÜ */
+header{
+  background:rgba(13,14,17,.96);
+  border-bottom:1px solid #292b30;
+  position:sticky;
+  top:0;
+  z-index:100;
+  backdrop-filter:blur(12px);
+}
+.nav{
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.logo{
+  font-size:21px;
+  font-weight:900;
+  letter-spacing:1px;
+  line-height:1.2;
+}
+.logo span{color:var(--orange)}
+.logo small{
+  display:block;
+  font-size:9px;
+  color:#aaa;
+  letter-spacing:3px;
+  margin-top:5px;
+}
+nav{display:flex;align-items:center;gap:27px}
+nav a{font-size:13px;color:#ddd;transition:.2s}
+nav a:hover{color:var(--orange)}
+.nav-call{
+  background:var(--orange);
+  padding:12px 18px;
+  border-radius:4px;
+  font-weight:bold;
+  font-size:13px;
+}
+
+/* ANA ALAN */
+.hero{
+  min-height:650px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  background:
+  linear-gradient(90deg,rgba(8,9,12,.98) 0%,rgba(8,9,12,.88) 43%,rgba(8,9,12,.32) 100%),
+  linear-gradient(0deg,#101114 0%,transparent 25%),
+  url('kirkgoz-kurtarici.jpg.jpeg') center 55%/cover no-repeat;
+}
+.hero:after{
+  content:"";
+  position:absolute;
+  right:-120px;
+  top:-180px;
+  width:480px;
+  height:480px;
+  border:1px solid rgba(255,107,25,.2);
+  border-radius:50%;
+  box-shadow:0 0 0 50px rgba(255,107,25,.025),
+  0 0 0 100px rgba(255,107,25,.02);
+}
+.hero-content{
+  position:relative;
+  z-index:2;
+  padding:90px 0;
+  max-width:700px;
+}
+.eyebrow{
+  color:var(--orange2);
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:3px;
+  margin-bottom:22px;
+}
+.eyebrow:before{
+  content:"";
+  display:inline-block;
+  width:30px;
+  height:2px;
+  background:var(--orange);
+  vertical-align:middle;
+  margin-right:10px;
+}
+h1{
+  font-size:clamp(42px,6vw,76px);
+  line-height:1.04;
+  font-weight:900;
+  letter-spacing:-2px;
+  text-transform:uppercase;
+}
+h1 span{color:var(--orange)}
+.hero-text{
+  color:#d0d0d0;
+  font-size:17px;
+  max-width:540px;
+  margin:24px 0 30px;
+}
+.actions{display:flex;gap:13px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:9px;
+  padding:15px 23px;
+  font-weight:bold;
+  font-size:13px;
+  border-radius:4px;
+  transition:.2s;
+}
+.btn-primary{background:var(--orange);color:white}
+.btn-primary:hover{background:#e95808;transform:translateY(-2px)}
+.btn-outline{border:1px solid #777;color:white}
+.btn-outline:hover{border-color:var(--orange);color:var(--orange)}
+.hero-note{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  margin-top:35px;
+  color:#ccc;
+  font-size:12px;
+}
+.dot{
+  width:8px;height:8px;
+  background:#43d17b;
+  border-radius:50%;
+  box-shadow:0 0 12px #43d17b;
+}
+
+/* GÜVEN ŞERİDİ */
+.quick-info{
+  background:#17191e;
+  border-top:1px solid #292b30;
+  border-bottom:1px solid #292b30;
+}
+.info-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+}
+.info-item{
+  padding:23px 15px;
+  text-align:center;
+  border-right:1px solid #303238;
+}
+.info-item:last-child{border:0}
+.info-item strong{
+  display:block;
+  font-size:15px;
+  color:white;
+}
+.info-item span{font-size:11px;color:var(--muted)}
+
+/* BAŞLIKLAR */
+section{padding:85px 0}
+.section-head{text-align:center;margin-bottom:42px}
+.kicker{
+  color:var(--orange);
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:3px;
+}
+.section-head h2{
+  font-size:clamp(29px,4vw,43px);
+  line-height:1.2;
+  margin:10px 0;
+  text-transform:uppercase;
+}
+.section-head h2 span{color:var(--orange)}
+.section-head p{color:var(--muted);font-size:14px}
+
+/* HİZMETLER */
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
+}
+.service-card{
+  background:linear-gradient(145deg,#1d2026,#15171b);
+  border:1px solid #292c32;
+  padding:29px 25px;
+  min-height:215px;
+  position:relative;
+  overflow:hidden;
+  transition:.25s;
+}
+.service-card:before{
+  content:"";
+  position:absolute;
+  left:0;top:0;
+  width:3px;height:0;
+  background:var(--orange);
+  transition:.25s;
+}
+.service-card:hover{
+  transform:translateY(-5px);
+  border-color:#555;
+}
+.service-card:hover:before{height:100%}
+.service-icon{
+  width:48px;height:48px;
+  display:grid;place-items:center;
+  background:rgba(255,107,25,.12);
+  color:var(--orange);
+  font-size:25px;
+  border-radius:8px;
+  margin-bottom:18px;
+}
+.service-card h3{font-size:17px;margin-bottom:9px}
+.service-card p{font-size:13px;color:var(--muted)}
+.service-number{
+  position:absolute;
+  right:20px;bottom:10px;
+  color:#ffffff08;
+  font-size:52px;
+  font-weight:900;
+}
+
+/* HAKKIMIZDA */
+.about{
+  background:#17191e;
+  border-top:1px solid #292b30;
+  border-bottom:1px solid #292b30;
+}
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:55px;
+}
+.about-visual{
+  min-height:380px;
+  position:relative;
+  background:
+  linear-gradient(0deg,rgba(0,0,0,.55),transparent),
+  url('kirkgoz-kurtarici.jpg.jpeg') center/cover no-repeat;
+  border:1px solid #333;
+}
+.about-label{
+  position:absolute;
+  bottom:20px;left:20px;
+  background:var(--orange);
+  padding:13px 19px;
+  font-weight:bold;
+  font-size:13px;
+}
+.about-copy h2{
+  font-size:clamp(30px,4vw,43px);
+  line-height:1.15;
+  margin:13px 0 20px;
+}
+.about-copy h2 span{color:var(--orange)}
+.about-copy p{color:#b9bbc1;font-size:14px;margin-bottom:15px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:25px 0}
+.check{font-size:13px;color:#eee}
+.check b{color:var(--orange);margin-right:8px}
+
+/* ÇAĞRI ALANI */
+.cta{
+  text-align:center;
+  background:
+  radial-gradient(ellipse at center,rgba(255,107,25,.17),transparent 65%),
+  #111216;
+  border-bottom:1px solid #292b30;
+}
+.cta h2{
+  font-size:clamp(30px,5vw,49px);
+  line-height:1.15;
+  margin:13px 0;
+}
+.cta h2 span{color:var(--orange)}
+.cta p{color:#bbb;margin-bottom:27px}
+
+/* YORUMLAR */
+.review-box{
+  max-width:720px;
+  margin:auto;
+  text-align:center;
+  background:#1a1c21;
+  border:1px solid #303239;
+  padding:35px 25px;
+}
+.stars{color:#ffb52e;font-size:25px;letter-spacing:5px}
+.review-box h3{font-size:22px;margin:10px 0}
+.review-box p{color:#aaa;font-size:14px;margin-bottom:22px}
+
+/* İLETİŞİM */
+.contact{background:#17191e}
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+.contact-card{
+  background:#202228;
+  border:1px solid #303239;
+  padding:24px;
+}
+.contact-card small{
+  color:var(--orange);
+  font-weight:bold;
+  letter-spacing:1px;
+}
+.contact-card h3{font-size:19px;margin:7px 0}
+.contact-card p{font-size:13px;color:#aaa}
+.contact-card a{color:white}
+.contact-card a:hover{color:var(--orange)}
+
+/* ALT BİLGİ */
+footer{
+  padding:35px 0 85px;
+  background:#0b0c0f;
+  text-align:center;
+}
+.footer-logo{font-size:21px;font-weight:900}
+.footer-logo span{color:var(--orange)}
+footer p{font-size:12px;color:#85878e;margin-top:8px}
+.footer-links{margin-top:15px;display:flex;justify-content:center;gap:20px;font-size:12px;color:#bbb}
+
+/* MOBİL SABİT BUTONLAR */
+.mobile-bar{display:none}
+
+@media(max-width:800px){
+  nav{display:none}
+  .nav{min-height:68px}
+  .nav-call{padding:10px 12px;font-size:11px}
+  .hero{min-height:620px;background-position:60% center}
+  .hero-content{padding:75px 0}
+  .hero-text{font-size:15px}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr;gap:30px}
+  .about-visual{min-height:320px}
+  section{padding:65px 0}
+  .mobile-bar{
+    display:flex;
+    position:fixed;
+    z-index:200;
+    bottom:0;left:0;width:100%;
+    box-shadow:0 -5px 25px #0008;
+  }
+  .mobile-bar a{
+    flex:1;
+    padding:15px 5px;
+    text-align:center;
+    font-weight:bold;
+    font-size:13px;
+    background:#159b55;
+  }
+  .mobile-bar a:first-child{background:var(--orange)}
+  footer{padding-bottom:90px}
+}
+@media(max-width:480px){
+  .logo{font-size:17px}
+  .nav-call{font-size:10px}
+  h1{letter-spacing:-1px}
+  .services-grid{grid-template-columns:1fr}
+  .service-card{min-height:185px}
+  .info-item{padding:17px 5px}
+  .info-item strong{font-size:12px}
+  .info-item span{font-size:9px}
+  .contact-grid{grid-template-columns:1fr}
+  .checks{grid-template-columns:1fr}
+  .hero{min-height:590px}
 }
 </style>
 </head>
@@ -88,148 +400,220 @@ body{padding-bottom:50px}
 <body>
 
 <header>
-<div class="nav">
-<div class="logo">KIRKGÖZ <span>YOL YARDIM</span></div>
-<nav>
-<a href="#anasayfa">Ana Sayfa</a>
-<a href="#hizmetler">Hizmetlerimiz</a>
-<a href="#hakkimizda">Hakkımızda</a>
-<a href="#iletisim">İletişim</a>
-</nav>
-</div>
+  <div class="container nav">
+    <a class="logo" href="#anasayfa">
+      KIRKGÖZ <span>YOL YARDIM</span>
+      <small>HER ZAMAN YANINIZDA</small>
+    </a>
+    <nav>
+      <a href="#anasayfa">Ana Sayfa</a>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#hakkimizda">Hakkımızda</a>
+      <a href="#yorumlar">Yorumlar</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="nav-call" href="tel:+905434884671">☎ 0543 488 46 71</a>
+  </div>
 </header>
 
 <main>
+
 <section class="hero" id="anasayfa">
-<div class="hero-content">
-<span class="tag">GAZİANTEP VE ÇEVRE İLLER</span>
-<h1>Yolda Kaldığınızda<br><span>Biz Yanınızdayız!</span></h1>
-<p>7/24 yol yardım ve oto kurtarma hizmeti. Aracınız nerede kalırsa kalsın, Kırkgöz Yol Yardım bir telefon uzağınızda.</p>
-<div class="buttons">
-<a class="btn orange" href="tel:+905434884671">☎ HEMEN ARA</a>
-<a class="btn outline" href="https://wa.me/905434884671">WHATSAPP İLE ULAŞ</a>
-</div>
-</div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">GAZİANTEP • TÜRKİYE</div>
+      <h1>YOLDA<br>KALMAYIN.<br><span>BİZ BURADAYIZ.</span></h1>
+      <p class="hero-text">
+        Aracınız yolda mı kaldı? Kırkgöz Yol Yardım olarak
+        Gaziantep ve çevre illerde oto kurtarma, yol yardım
+        ve araç taşıma desteği için bir telefon uzağınızdayız.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:+905434884671">☎ HEMEN BİZİ ARAYIN</a>
+        <a class="btn btn-outline" href="https://wa.me/905434884671">WHATSAPP İLE ULAŞIN</a>
+      </div>
+      <div class="hero-note">
+        <span class="dot"></span>
+        YOL YARDIM İÇİN 7 GÜN 24 SAAT İLETİŞİM
+      </div>
+    </div>
+  </div>
 </section>
 
+<div class="quick-info">
+  <div class="container info-grid">
+    <div class="info-item">
+      <strong>7/24 İLETİŞİM</strong>
+      <span>İhtiyacınız olduğunda bizi arayın</span>
+    </div>
+    <div class="info-item">
+      <strong>GAZİANTEP VE ÇEVRESİ</strong>
+      <span>Yerinde yol yardım ve kurtarma</span>
+    </div>
+    <div class="info-item">
+      <strong>ŞEHİRLER ARASI</strong>
+      <span>Araç taşıma için iletişime geçin</span>
+    </div>
+  </div>
+</div>
+
 <section id="hizmetler">
-<div class="container">
-<h2 class="section-title">HİZMET<span>LERİMİZ</span></h2>
-<p class="subtitle">Yolculuğunuz yarım kalmasın. İhtiyacınız olan desteği sağlayalım.</p>
-<div class="services">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">NE YAPIYORUZ?</div>
+      <h2>HİZMET <span>ALANLARIMIZ</span></h2>
+      <p>Yolda kaldığınızda ihtiyacınız olan destek için yanınızdayız.</p>
+    </div>
 
-<div class="service">
-<div class="symbol">🚛</div>
-<h3>Oto Kurtarma</h3>
-<p>Yolda kalan araçlarınız için profesyonel kurtarma ve çekici desteği.</p>
-</div>
-
-<div class="service">
-<div class="symbol">🛠️</div>
-<h3>7/24 Yol Yardım</h3>
-<p>Acil durumlarda günün her saati yol yardım hizmeti.</p>
-</div>
-
-<div class="service">
-<div class="symbol">🚗</div>
-<h3>Araç Taşıma</h3>
-<p>Aracınızın güvenli şekilde ihtiyaç duyduğunuz noktaya taşınması.</p>
-</div>
-
-<div class="service">
-<div class="symbol">🔋</div>
-<h3>Akü Takviyesi</h3>
-<p>Akü kaynaklı yolda kalma durumlarında destek.</p>
-</div>
-
-<div class="service">
-<div class="symbol">🛞</div>
-<h3>Lastik Yardımı</h3>
-<p>Lastik sorunlarında bulunduğunuz noktada yardım.</p>
-</div>
-
-<div class="service">
-<div class="symbol">📍</div>
-<h3>Şehirler Arası Taşıma</h3>
-<p>Gaziantep ve çevre illerden şehirler arası araç taşıma.</p>
-</div>
-
-</div>
-</div>
+    <div class="services-grid">
+      <article class="service-card">
+        <div class="service-icon">🚛</div>
+        <h3>Oto Kurtarma</h3>
+        <p>Yolda kalan araçlarınız için oto kurtarma ve çekici desteği.</p>
+        <div class="service-number">01</div>
+      </article>
+      <article class="service-card">
+        <div class="service-icon">🛠️</div>
+        <h3>Acil Yol Yardım</h3>
+        <p>Yolculuğunuz yarım kaldığında ihtiyacınıza uygun destek.</p>
+        <div class="service-number">02</div>
+      </article>
+      <article class="service-card">
+        <div class="service-icon">🚗</div>
+        <h3>Araç Taşıma</h3>
+        <p>Aracınızın belirlediğiniz noktaya taşınması için hizmet.</p>
+        <div class="service-number">03</div>
+      </article>
+      <article class="service-card">
+        <div class="service-icon">🔋</div>
+        <h3>Akü Desteği</h3>
+        <p>Akü kaynaklı yolda kalma durumlarında destek için arayın.</p>
+        <div class="service-number">04</div>
+      </article>
+      <article class="service-card">
+        <div class="service-icon">🛞</div>
+        <h3>Lastik Yardımı</h3>
+        <p>Lastik sorunlarında bulunduğunuz konum için destek alın.</p>
+        <div class="service-number">05</div>
+      </article>
+      <article class="service-card">
+        <div class="service-icon">🛣️</div>
+        <h3>Şehirler Arası Taşıma</h3>
+        <p>Gaziantep çıkışlı ve çevre illere araç taşıma talepleriniz.</p>
+        <div class="service-number">06</div>
+      </article>
+    </div>
+  </div>
 </section>
 
 <section class="about" id="hakkimizda">
-<div class="container about-grid">
-<div>
-<h2>YOLDA KALMAYIN,<br><span>KIRKGÖZ YANINIZDA!</span></h2>
-<p>Kırkgöz Yol Yardım olarak Gaziantep ve çevresinde yol yardım ve oto kurtarma hizmetleri sunuyoruz.</p>
-<p>Amacımız, yolda kaldığınızda size hızlı, güvenilir ve çözüm odaklı destek sağlamaktır.</p>
-<div class="features">
-<div class="feature">✓ 7/24 İletişim</div>
-<div class="feature">✓ Güvenilir Hizmet</div>
-<div class="feature">✓ Şehirler Arası Destek</div>
-<div class="feature">✓ Müşteri Memnuniyeti</div>
-</div>
-</div>
-<div>
-<h2><span>HER ZAMAN</span><br>YANINIZDAYIZ!</h2>
-<p>Bir telefonla bize ulaşın, ihtiyacınız olan desteği birlikte planlayalım.</p>
-<a class="btn orange" href="tel:+905434884671">0543 488 46 71</a>
-</div>
-</div>
+  <div class="container about-grid">
+    <div class="about-visual">
+      <div class="about-label">KIRKGÖZ YOL YARDIM</div>
+    </div>
+    <div class="about-copy">
+      <div class="kicker">BİZ KİMİZ?</div>
+      <h2>YOLDA KALDIĞINIZDA<br><span>GÜVENİLİR DESTEĞİNİZ.</span></h2>
+      <p>
+        Kırkgöz Yol Yardım olarak Gaziantep ve çevre illerde
+        yol yardım, oto kurtarma ve araç taşıma hizmetleri sunuyoruz.
+      </p>
+      <p>
+        Her araç ve her yol durumu farklıdır. Bizi arayın,
+        konumunuzu ve ihtiyacınızı paylaşın; size uygun
+        hizmet ve fiyat bilgisini birlikte belirleyelim.
+      </p>
+      <div class="checks">
+        <div class="check"><b>✓</b> 7/24 iletişim</div>
+        <div class="check"><b>✓</b> Çözüm odaklı hizmet</div>
+        <div class="check"><b>✓</b> Gaziantep ve çevresi</div>
+        <div class="check"><b>✓</b> Şehirler arası destek</div>
+      </div>
+      <a class="btn btn-primary" href="tel:+905434884671">BİZİ ARAYIN</a>
+    </div>
+  </div>
 </section>
 
-<section class="callout">
-<div class="container">
-<h2>YOLDA MI KALDINIZ?</h2>
-<p>Vakit kaybetmeyin, hemen bizi arayın!</p>
-<a class="btn" href="tel:+905434884671">☎ 0543 488 46 71</a>
-</div>
+<section class="cta">
+  <div class="container">
+    <div class="kicker">BİR TELEFON UZAĞINIZDAYIZ</div>
+    <h2>YOLDA MI <span>KALDINIZ?</span></h2>
+    <p>Konumunuzu paylaşın, ihtiyacınız olan desteği konuşalım.</p>
+    <div class="actions" style="justify-content:center">
+      <a class="btn btn-primary" href="tel:+905434884671">☎ 0543 488 46 71</a>
+      <a class="btn btn-outline" href="https://wa.me/905434884671">WHATSAPP</a>
+    </div>
+  </div>
 </section>
 
-<section class="reviews">
-<div class="container">
-<h2 class="section-title">MÜŞTERİ <span>YORUMLARI</span></h2>
-<p class="subtitle">Hizmetimizi değerlendirmek ve yorumları görmek için Google sayfamızı ziyaret edin.</p>
-<a href="https://g.page/r/CTijVnpC7C7uEBM/review" target="_blank" rel="noopener">Google'da yorumlarımızı gör / Yorum yap →</a>
-</div>
+<section id="yorumlar">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">MÜŞTERİ MEMNUNİYETİ</div>
+      <h2>BİZİ <span>DEĞERLENDİRİN</span></h2>
+      <p>Google işletme sayfamızı ziyaret ederek müşteri yorumlarını inceleyebilirsiniz.</p>
+    </div>
+    <div class="review-box">
+      <div class="stars">★★★★★</div>
+      <h3>Görüşleriniz bizim için değerli.</h3>
+      <p>Hizmet aldıysanız deneyiminizi Google'da paylaşarak bize destek olabilirsiniz.</p>
+      <a class="btn btn-primary" href="https://g.page/r/CTijVnpC7C7uEBM/review" target="_blank" rel="noopener">
+        GOOGLE YORUMLARINI GÖR
+      </a>
+    </div>
+  </div>
 </section>
 
 <section class="contact" id="iletisim">
-<div class="container">
-<h2 class="section-title">BİZE <span>ULAŞIN</span></h2>
-<p class="subtitle">Yol yardım için hemen iletişime geçin.</p>
-<div class="contact-grid">
-<div class="contact-card">
-<h3>☎ Telefon</h3>
-<p><a href="tel:+905434884671">0543 488 46 71</a></p>
-</div>
-<div class="contact-card">
-<h3>✉ WhatsApp</h3>
-<p><a href="https://wa.me/905434884671">WhatsApp üzerinden mesaj gönderin</a></p>
-</div>
-<div class="contact-card">
-<h3>📍 Hizmet Bölgemiz</h3>
-<p>Gaziantep ve çevre iller</p>
-</div>
-<div class="contact-card">
-<h3>⏰ Hizmet Saatleri</h3>
-<p>7 gün 24 saat iletişim</p>
-</div>
-</div>
-</div>
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">İLETİŞİM</div>
+      <h2>BİZE <span>ULAŞIN</span></h2>
+      <p>Yol yardım ve araç kurtarma talepleriniz için iletişime geçin.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <small>TELEFON</small>
+        <h3><a href="tel:+905434884671">0543 488 46 71</a></h3>
+        <p>Hemen arayın, ihtiyacınızı anlatalım.</p>
+      </div>
+      <div class="contact-card">
+        <small>WHATSAPP</small>
+        <h3><a href="https://wa.me/905434884671">WhatsApp'tan Yazın</a></h3>
+        <p>Konumunuzu ve araç bilgilerinizi paylaşabilirsiniz.</p>
+      </div>
+      <div class="contact-card">
+        <small>HİZMET BÖLGESİ</small>
+        <h3>Gaziantep ve Çevre İller</h3>
+        <p>Şehir içi ve şehirler arası hizmet talepleri.</p>
+      </div>
+      <div class="contact-card">
+        <small>ÇALIŞMA BİLGİSİ</small>
+        <h3>7 Gün 24 Saat İletişim</h3>
+        <p>Yol yardım ihtiyacınız için bizi arayabilirsiniz.</p>
+      </div>
+    </div>
+  </div>
 </section>
+
 </main>
 
 <footer>
-<p><strong>KIRKGÖZ YOL YARDIM</strong></p>
-<p>Her zaman yanınızda!</p>
-<p>© 2026 Kırkgöz Yol Yardım. Tüm hakları saklıdır.</p>
+  <div class="container">
+    <div class="footer-logo">KIRKGÖZ <span>YOL YARDIM</span></div>
+    <p>Her zaman yanınızda!</p>
+    <div class="footer-links">
+      <a href="#anasayfa">Ana Sayfa</a>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#iletisim">İletişim</a>
+    </div>
+    <p>© 2026 Kırkgöz Yol Yardım. Tüm hakları saklıdır.</p>
+  </div>
 </footer>
 
-<div class="mobile-buttons">
-<a href="tel:+905434884671">☎ HEMEN ARA</a>
-<a href="https://wa.me/905434884671">WHATSAPP</a>
+<div class="mobile-bar">
+  <a href="tel:+905434884671">☎ HEMEN ARA</a>
+  <a href="https://wa.me/905434884671">WHATSAPP</a>
 </div>
 
 </body>
